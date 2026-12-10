@@ -1,0 +1,1103 @@
+/* ==========================================================================
+   AAVISHKAR'27 OFFICIAL REGISTRATION RECEIPT - 1080 x 1350 PX (4:5 RATIO)
+   Government College of Engineering, Karad
+   Autonomous Institute | Established 1960
+   Target: Exact 4:5 Portrait Ratio (1080 x 1350 px), Zero Multi-page Overflow
+   ========================================================================== */
+
+@page {
+  size: 210mm 262.5mm;
+  margin: 0;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body.print-receipt-body {
+  background-color: #08090C;
+  color: #FFFFFF;
+  margin: 0;
+  padding: 1rem 0;
+  -webkit-print-color-adjust: exact !important;
+  print-color-adjust: exact !important;
+}
+
+body.print-receipt-body::before {
+  display: none !important;
+}
+
+/* Screen Action Toolbar (Hidden during print) */
+.rc-screen-actions {
+  max-width: 720px;
+  margin: 0 auto 0.75rem auto;
+  padding: 0 0.5rem;
+}
+
+.rc-actions-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #121316;
+  border: 1px solid #343943;
+  border-radius: 6px;
+  padding: 0.6rem 1rem;
+  gap: 0.75rem;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
+}
+
+.rc-actions-left {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  min-width: 0;
+}
+
+.rc-verified-badge {
+  background: rgba(34, 197, 94, 0.15);
+  color: #4ADE80;
+  border: 1px solid rgba(34, 197, 94, 0.3);
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+}
+
+.rc-actions-recno {
+  font-family: monospace;
+  font-size: 0.8rem;
+  color: #C6A45B;
+  font-weight: 700;
+}
+
+.rc-actions-right {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-shrink: 0;
+}
+
+.rc-action-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 0.45rem 0.85rem;
+  border-radius: 4px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  border: none;
+}
+
+.rc-action-btn.primary {
+  background-color: #C6A45B;
+  color: #08090C;
+}
+
+.rc-action-btn.primary:hover {
+  background-color: #E5C884;
+}
+
+.rc-action-btn.secondary {
+  background-color: #171D29;
+  color: #FFFFFF;
+  border: 1px solid #343943;
+}
+
+.rc-action-btn.secondary:hover {
+  border-color: #C6A45B;
+  color: #C6A45B;
+}
+
+.rc-action-btn.share-btn {
+  background-color: #16A34A;
+  color: #FFFFFF;
+}
+
+.rc-action-btn.share-btn:hover {
+  background-color: #22C55E;
+}
+
+.rc-action-btn.image-btn {
+  background-color: #2563EB;
+  color: #FFFFFF;
+}
+
+.rc-action-btn.image-btn:hover {
+  background-color: #3B82F6;
+}
+
+.rc-toast {
+  position: fixed;
+  bottom: 1.5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #16A34A;
+  color: #FFFFFF;
+  padding: 0.75rem 1.4rem;
+  border-radius: 6px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.45);
+  z-index: 99999;
+  text-align: center;
+  max-width: 90%;
+  display: none;
+  animation: fadeIn 0.2s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translate(-50%, 10px); }
+  to { opacity: 1; transform: translate(-50%, 0); }
+}
+
+.a4-stage {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-bottom: 2rem;
+}
+
+.official-receipt-wrapper {
+  width: 720px;
+  min-width: 720px;
+  max-width: 720px;
+  height: 900px;
+  min-height: 900px;
+  max-height: 900px;
+  aspect-ratio: 1080 / 1350;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin: 0 auto;
+  background-color: #FFFFFF;
+  border: 1.5px solid #08090C;
+  box-shadow: 0 4px 28px rgba(0, 0, 0, 0.45);
+  border-radius: 4px;
+  overflow: hidden;
+  box-sizing: border-box;
+  page-break-inside: avoid !important;
+  break-inside: avoid !important;
+}
+
+/* 1. Header Dark */
+.rc-header-dark {
+  background-color: #08090C;
+  color: #FFFFFF;
+  padding: 0.85rem 1.4rem 0.75rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.rc-header-brand {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  position: relative;
+  z-index: 5;
+}
+
+.rc-logo-img {
+  height: 42px;
+  width: auto;
+  object-fit: contain;
+}
+
+.rc-title-main {
+  font-size: 1.45rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  color: #FFFFFF;
+}
+
+.rc-subtitle-gold {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #C6A45B;
+  letter-spacing: 0.08em;
+  margin-top: 0.05rem;
+}
+
+.rc-inst-line {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #E5E7EB;
+  margin-top: 0.15rem;
+}
+
+.rc-inst-name {
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: #D1D5DB;
+}
+
+.rc-inst-sub, .rc-inst-est {
+  font-size: 0.68rem;
+  color: #9CA3AF;
+  line-height: 1.25;
+}
+
+/* Top-Right Authentic Logo Watermark */
+.rc-header-watermark {
+  position: absolute;
+  top: 50%;
+  right: 1.25rem;
+  transform: translateY(-50%);
+  width: 95px;
+  height: 95px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.rc-header-watermark-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  opacity: 0.20;
+  filter: drop-shadow(0 0 8px rgba(198, 164, 91, 0.25));
+}
+
+.rc-divider-gold {
+  height: 2px;
+  background: linear-gradient(90deg, #9B6947 0%, #C6A45B 50%, #E5C884 100%);
+}
+
+/* 2. Receipt ID Bar */
+.rc-id-bar {
+  background-color: #08090C;
+  border-top: 1px solid #1E2330;
+  padding: 0.6rem 1.4rem;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.rc-tracking-label {
+  font-size: 0.65rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: #9CA3AF;
+}
+
+.rc-headline-receipt {
+  font-size: 1.6rem;
+  font-weight: 900;
+  letter-spacing: 0.06em;
+  color: #FFFFFF;
+  line-height: 1.05;
+  margin: 0.1rem 0;
+}
+
+.rc-thankyou-text {
+  font-size: 0.72rem;
+  color: #9CA3AF;
+  line-height: 1.3;
+}
+
+.rc-id-right {
+  border-left: 1px solid #232730;
+  padding-left: 1.25rem;
+  text-align: left;
+}
+
+.rc-receipt-no {
+  font-family: 'Poppins', monospace;
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: #C6A45B;
+  letter-spacing: 0.04em;
+  margin-top: 0.05rem;
+}
+
+.rc-issued-date {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: #E5E7EB;
+  margin-top: 0.05rem;
+}
+
+/* 3. White Document Body */
+.rc-body-white {
+  background-color: #FFFFFF;
+  color: #111827;
+  padding: 1.1rem 1.6rem;
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-sizing: border-box;
+}
+
+.rc-section-title {
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  color: #111827;
+  border-bottom: 1.5px solid #111827;
+  padding-bottom: 0.15rem;
+  margin-bottom: 0.4rem;
+}
+
+.rc-details-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.35rem 1.4rem;
+  margin-bottom: 0.55rem;
+}
+
+.rc-field-col {
+  display: flex;
+  flex-direction: column;
+}
+
+.rc-field-label {
+  font-size: 0.62rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #4B5563;
+  margin-bottom: 0.05rem;
+}
+
+.rc-field-value {
+  font-size: 0.88rem;
+  font-weight: 800;
+  color: #111827;
+  line-height: 1.2;
+}
+
+.rc-highlight-event {
+  color: #111827;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+}
+
+/* Event Box */
+.rc-event-box {
+  background-color: #FFFFFF;
+  border: 1.5px solid #D1D5DB;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 0.5rem;
+}
+
+.rc-event-topbar {
+  background-color: #08090C;
+  color: #FFFFFF;
+  padding: 0.25rem 0.75rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.rc-event-topbar-center {
+  color: #C6A45B;
+  font-weight: 800;
+}
+
+.rc-event-topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  color: #E5E7EB;
+  font-weight: 600;
+  font-size: 0.66rem;
+  text-transform: uppercase;
+}
+
+.rc-event-inner {
+  display: grid;
+  grid-template-columns: 2.1fr 1.3fr 1.1fr;
+  align-items: center;
+  padding: 0.5rem 0.75rem;
+}
+
+.rc-event-title-block {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  border-right: 1.5px solid #E5E7EB;
+  padding-right: 0.75rem;
+}
+
+.rc-event-icon-box {
+  width: 32px;
+  height: 32px;
+  background-color: #08090C;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.rc-event-name-large {
+  font-size: 1.05rem;
+  font-weight: 900;
+  color: #111827;
+  line-height: 1.15;
+}
+
+.rc-event-sub-info {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #4B5563;
+  text-transform: uppercase;
+  margin-top: 0.05rem;
+}
+
+.rc-event-date-stamp {
+  font-size: 0.68rem;
+  color: #6B7280;
+}
+
+.rc-event-type-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-right: 1.5px solid #E5E7EB;
+  padding: 0 0.75rem;
+  text-align: center;
+}
+
+.rc-participation-pill {
+  font-size: 1.1rem;
+  font-weight: 900;
+  text-align: center;
+  color: #111827;
+}
+
+.rc-event-fee-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding-left: 0.75rem;
+  text-align: center;
+}
+
+.rc-event-fee-val {
+  font-size: 1.3rem;
+  font-weight: 900;
+  text-align: center;
+  color: #111827;
+}
+
+/* Payment Grid */
+.rc-payment-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  align-items: center;
+  border-bottom: 1.5px solid #D1D5DB;
+  padding: 0.4rem 0;
+  margin-bottom: 0.55rem;
+}
+
+.rc-pay-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.rc-pay-col:not(:last-child) {
+  border-right: 1.5px solid #E5E7EB;
+}
+
+.rc-pay-val {
+  font-size: 1.05rem;
+  font-weight: 900;
+  color: #111827;
+  margin-top: 0.05rem;
+}
+
+.rc-status-verified {
+  color: #16A34A !important;
+  font-size: 1.05rem;
+  letter-spacing: 0.05em;
+}
+
+.rc-amount-received {
+  font-size: 1.25rem;
+  font-weight: 900;
+  color: #111827;
+}
+
+/* Important Banner */
+.rc-important-banner {
+  background-color: #FFFFFF;
+  border: 1.5px solid #08090C;
+  border-radius: 4px;
+  padding: 0.55rem 0.85rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.rc-important-heading {
+  font-size: 0.85rem;
+  font-weight: 900;
+  letter-spacing: 0.1em;
+  color: #111827;
+  text-align: center;
+}
+
+.rc-important-content-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.rc-important-p {
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: #1F2937;
+  line-height: 1.32;
+  margin: 0;
+  flex: 1;
+}
+
+/* Enlarged QR Code Box */
+.rc-qr-box {
+  background-color: #FEF9C3;
+  border: 1.5px solid #CA8A04;
+  border-radius: 4px;
+  padding: 0.3rem 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-shrink: 0;
+}
+
+.rc-qr-cta {
+  font-size: 0.62rem;
+  font-weight: 800;
+  line-height: 1.15;
+  color: #854D0E;
+  letter-spacing: 0.02em;
+}
+
+.rc-qr-image {
+  width: 60px;
+  height: 60px;
+  border-radius: 3px;
+  background: #FFFFFF;
+  border: 1px solid #A16207;
+  padding: 2px;
+  object-fit: contain;
+}
+
+/* 4. Footer Dark */
+.rc-footer-dark {
+  background-color: #08090C;
+  color: #FFFFFF;
+  padding: 0.6rem 1.4rem 0.55rem;
+  border-top: 2px solid #C6A45B;
+}
+
+.rc-footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #1E2330;
+  padding-bottom: 0.45rem;
+  margin-bottom: 0.45rem;
+}
+
+.rc-confirmed-block {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  flex: 1;
+}
+
+.rc-check-circle {
+  width: 28px;
+  height: 28px;
+  background-color: #C6A45B;
+  color: #08090C;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.rc-check-circle svg {
+  width: 16px;
+  height: 16px;
+}
+
+.rc-conf-title {
+  color: #C6A45B;
+  font-size: 0.85rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
+.rc-conf-sub {
+  font-size: 0.68rem;
+  color: #9CA3AF;
+  line-height: 1.25;
+}
+
+.rc-assigned-block {
+  border-left: 1px solid #232730;
+  padding-left: 1.25rem;
+  text-align: left;
+}
+
+.rc-assigned-label {
+  font-size: 0.62rem;
+  font-weight: 700;
+  color: #9CA3AF;
+  letter-spacing: 0.08em;
+}
+
+.rc-assigned-name {
+  color: #C6A45B;
+  font-size: 0.98rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+
+.rc-assigned-role {
+  font-size: 0.72rem;
+  color: #D1D5DB;
+}
+
+.rc-footer-bottom-brand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+}
+
+.rc-footer-logo-img {
+  height: 16px;
+  width: auto;
+}
+
+.rc-footer-brand-title {
+  font-size: 0.85rem;
+  font-weight: 800;
+  color: #FFFFFF;
+}
+
+.rc-footer-brand-sub {
+  font-size: 0.72rem;
+  color: #C6A45B;
+  font-weight: 700;
+}
+
+/* ==========================================================================
+   PRINT OVERRIDES — SINGLE-PAGE A4 PORTRAIT GUARANTEE
+   Zero margin @page prevents unwanted browser header/footer dates and URLs,
+   ensuring the receipt voucher fits strictly onto EXACTLY 1 A4 SHEET.
+   ========================================================================== */
+@media print {
+  @page {
+    size: 210mm 262.5mm;
+    margin: 0 !important;
+  }
+
+  html, body {
+    width: 210mm !important;
+    height: 262.5mm !important;
+    max-height: 262.5mm !important;
+    background-color: #FFFFFF !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    overflow: hidden !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .a4-stage {
+    padding: 0 !important;
+    margin: 0 !important;
+    width: 210mm !important;
+    height: 262.5mm !important;
+    display: block !important;
+  }
+
+  .official-receipt-wrapper {
+    border: none !important;
+    box-shadow: none !important;
+    width: 210mm !important;
+    min-width: 210mm !important;
+    max-width: 210mm !important;
+    height: 262.5mm !important;
+    min-height: 262.5mm !important;
+    max-height: 262.5mm !important;
+    aspect-ratio: 1080 / 1350 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    page-break-inside: avoid !important;
+    break-inside: avoid !important;
+    page-break-after: avoid !important;
+    break-after: avoid !important;
+  }
+
+  .rc-header-dark {
+    padding: 0.85rem 1.4rem 0.75rem !important;
+  }
+
+  .rc-header-brand {
+    display: flex !important;
+    flex-direction: row !important;
+    gap: 1rem !important;
+  }
+
+  .rc-id-bar {
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: space-between !important;
+    padding: 0.55rem 1.4rem !important;
+  }
+
+  .rc-id-right {
+    text-align: right !important;
+  }
+
+  .rc-body-white {
+    padding: 0.65rem 1.4rem 0.55rem !important;
+  }
+
+  .rc-details-grid {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    gap: 0.35rem 1.4rem !important;
+    margin-bottom: 0.55rem !important;
+  }
+
+  .rc-event-inner {
+    display: grid !important;
+    grid-template-columns: 2.2fr 1fr 1fr !important;
+    padding: 0.45rem 0.75rem !important;
+    gap: 0.5rem !important;
+  }
+
+  .rc-participation-pill {
+    text-align: center !important;
+  }
+
+  .rc-event-fee-val {
+    text-align: right !important;
+  }
+
+  .rc-payment-grid {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr 1fr !important;
+    gap: 0.35rem 1.4rem !important;
+    padding-bottom: 0.35rem !important;
+    margin-bottom: 0.45rem !important;
+  }
+
+  .rc-important-banner {
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    padding: 0.45rem 0.75rem !important;
+  }
+
+  .rc-qr-box {
+    width: auto !important;
+    padding: 0.3rem 0.5rem !important;
+  }
+
+  .rc-footer-dark {
+    padding: 0.55rem 1.4rem 0.55rem !important;
+  }
+
+  .rc-footer-inner {
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    padding-bottom: 0.35rem !important;
+    margin-bottom: 0.35rem !important;
+  }
+
+  .rc-assigned-block {
+    text-align: right !important;
+  }
+
+  .rc-header-dark,
+  .rc-id-bar,
+  .rc-body-white,
+  .rc-event-box,
+  .rc-payment-grid,
+  .rc-important-banner,
+  .rc-footer-dark {
+    page-break-inside: avoid !important;
+    break-inside: avoid !important;
+  }
+}
+
+/* ==========================================================================
+   MOBILE SCREEN TOOLBAR (< 640px)
+   The toolbar adapts for mobile touch, while .official-receipt-wrapper
+   maintains STRICT IMMUTABLE A4 PORTRAIT metrics on all devices!
+   ========================================================================== */
+@media screen and (max-width: 640px) {
+  body.print-receipt-body {
+    padding: 0.5rem 0.25rem 1.5rem 0.25rem;
+  }
+
+  .rc-screen-actions {
+    max-width: 100%;
+    padding: 0;
+    margin-bottom: 0.65rem;
+  }
+
+  .rc-actions-inner {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.6rem;
+    padding: 0.65rem 0.75rem;
+  }
+
+  .rc-actions-left {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+  }
+
+  .rc-actions-right {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.5rem;
+    width: 100%;
+  }
+
+  .rc-action-btn {
+    width: 100%;
+    justify-content: center;
+    padding: 0.65rem 0.5rem;
+    font-size: 0.72rem;
+  }
+}
+
+/* ==========================================================================
+   STRICT A4 PORTRAIT EXPORT CLONE STYLES
+   Ensures that whether generated on mobile or desktop, the exported PDF/Image
+   is ALWAYS strictly in standard single-page A4 Portrait format.
+   ========================================================================== */
+.a4-strict-portrait-export {
+  width: 720px !important;
+  min-width: 720px !important;
+  max-width: 720px !important;
+  height: 900px !important;
+  min-height: 900px !important;
+  max-height: 900px !important;
+  aspect-ratio: 1080 / 1350 !important;
+  margin: 0 !important;
+  background-color: #FFFFFF !important;
+  border: 1.5px solid #08090C !important;
+  border-radius: 4px !important;
+  box-shadow: none !important;
+  box-sizing: border-box !important;
+  page-break-inside: avoid !important;
+  break-inside: avoid !important;
+}
+
+.a4-strict-portrait-export .rc-header-dark {
+  padding: 0.85rem 1.4rem 0.75rem !important;
+}
+
+.a4-strict-portrait-export .rc-header-brand {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: flex-start !important;
+  gap: 1rem !important;
+}
+
+.a4-strict-portrait-export .rc-logo-img {
+  height: 42px !important;
+}
+
+.a4-strict-portrait-export .rc-title-main {
+  font-size: 1.45rem !important;
+}
+
+.a4-strict-portrait-export .rc-header-watermark {
+  width: 95px !important;
+  height: 95px !important;
+  right: 1.25rem !important;
+  opacity: 0.20 !important;
+}
+
+.a4-strict-portrait-export .rc-id-bar {
+  display: flex !important;
+  flex-direction: row !important;
+  justify-content: space-between !important;
+  align-items: flex-start !important;
+  padding: 0.55rem 1.4rem !important;
+}
+
+.a4-strict-portrait-export .rc-id-right {
+  text-align: right !important;
+}
+
+.a4-strict-portrait-export .rc-headline-receipt {
+  font-size: 1.45rem !important;
+}
+
+.a4-strict-portrait-export .rc-receipt-no {
+  font-size: 1.05rem !important;
+}
+
+.a4-strict-portrait-export .rc-body-white {
+  padding: 0.65rem 1.4rem 0.55rem !important;
+}
+
+.a4-strict-portrait-export .rc-details-grid {
+  display: grid !important;
+  grid-template-columns: 1fr 1fr !important;
+  gap: 0.35rem 1.4rem !important;
+  margin-bottom: 0.55rem !important;
+}
+
+.a4-strict-portrait-export .rc-field-value {
+  font-size: 0.88rem !important;
+}
+
+.a4-strict-portrait-export .rc-event-box {
+  margin-bottom: 0.5rem !important;
+}
+
+.a4-strict-portrait-export .rc-event-topbar {
+  padding: 0.25rem 0.75rem !important;
+  font-size: 0.68rem !important;
+}
+
+.a4-strict-portrait-export .rc-event-inner {
+  display: grid !important;
+  grid-template-columns: 2.2fr 1fr 1fr !important;
+  padding: 0.45rem 0.75rem !important;
+  gap: 0.5rem !important;
+}
+
+.a4-strict-portrait-export .rc-event-icon-box {
+  width: 30px !important;
+  height: 30px !important;
+}
+
+.a4-strict-portrait-export .rc-event-name-large {
+  font-size: 0.95rem !important;
+}
+
+.a4-strict-portrait-export .rc-participation-pill {
+  font-size: 0.85rem !important;
+  text-align: center !important;
+}
+
+.a4-strict-portrait-export .rc-event-fee-val {
+  font-size: 1.15rem !important;
+  text-align: right !important;
+}
+
+.a4-strict-portrait-export .rc-payment-grid {
+  display: grid !important;
+  grid-template-columns: 1fr 1fr 1fr !important;
+  gap: 0.35rem 1.4rem !important;
+  padding-bottom: 0.35rem !important;
+  margin-bottom: 0.45rem !important;
+}
+
+.a4-strict-portrait-export .rc-pay-val {
+  font-size: 0.92rem !important;
+}
+
+.a4-strict-portrait-export .rc-amount-received {
+  font-size: 1.1rem !important;
+}
+
+.a4-strict-portrait-export .rc-important-banner {
+  display: flex !important;
+  flex-direction: row !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  padding: 0.45rem 0.75rem !important;
+}
+
+.a4-strict-portrait-export .rc-qr-box {
+  width: auto !important;
+  padding: 0.3rem 0.5rem !important;
+  gap: 0.5rem !important;
+  justify-content: flex-start !important;
+}
+
+.a4-strict-portrait-export .rc-qr-image {
+  width: 60px !important;
+  height: 60px !important;
+}
+
+.a4-strict-portrait-export .rc-footer-dark {
+  padding: 0.55rem 1.4rem 0.55rem !important;
+}
+
+.a4-strict-portrait-export .rc-footer-inner {
+  display: flex !important;
+  flex-direction: row !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  padding-bottom: 0.35rem !important;
+  margin-bottom: 0.35rem !important;
+}
+
+.a4-strict-portrait-export .rc-check-circle {
+  width: 26px !important;
+  height: 26px !important;
+}
+
+.a4-strict-portrait-export .rc-conf-title {
+  font-size: 0.78rem !important;
+}
+
+.a4-strict-portrait-export .rc-conf-sub {
+  font-size: 0.64rem !important;
+}
+
+.a4-strict-portrait-export .rc-assigned-name {
+  font-size: 0.88rem !important;
+}
+
+.a4-strict-portrait-export .rc-assigned-block {
+  text-align: right !important;
+}

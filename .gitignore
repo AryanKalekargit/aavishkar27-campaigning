@@ -1,0 +1,21 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Local SQLite database files
+database/*.sqlite
+database/*.sqlite-shm
+database/*.sqlite-wal
+
+# User uploads and temporary artifacts
+uploads/payment_proofs/*
+!uploads/payment_proofs/.gitkeep
+tmp_chrome/
+*.log
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" fill="none">
+  <!-- Outer Ring with Architectural Precision -->
+  <circle cx="120" cy="120" r="114" stroke="#C6A45B" stroke-width="2.5" fill="#121316"/>
+  <circle cx="120" cy="120" r="106" stroke="#343943" stroke-width="1.5" stroke-dasharray="4 2"/>
+  <circle cx="120" cy="120" r="98" stroke="#C6A45B" stroke-width="1"/>
+  
+  <!-- Institutional Text on Ring Path -->
+  <path id="textPathUpper" d="M 32,120 A 88,88 0 0,1 208,120" fill="none"/>
+  <text font-family="'Poppins', sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF" letter-spacing="0.12em">
+    <textPath href="#textPathUpper" startOffset="50%" text-anchor="middle">
+      GOVT. COLLEGE OF ENGINEERING, KARAD
+    </textPath>
+  </text>
+  
+  <path id="textPathLower" d="M 208,120 A 88,88 0 0,1 32,120" fill="none"/>
+  <text font-family="'Poppins', sans-serif" font-size="9.5" font-weight="600" fill="#C6A45B" letter-spacing="0.16em">
+    <textPath href="#textPathLower" startOffset="50%" text-anchor="middle">
+      ★ AUTONOMOUS INSTITUTE • ESTD 1960 ★
+    </textPath>
+  </text>
+  
+  <!-- Inner Architectural Core -->
+  <circle cx="120" cy="120" r="64" stroke="#343943" stroke-width="2" fill="#08090C"/>
+  <polygon points="120,68 165,94 165,146 120,172 75,146 75,94" stroke="#C6A45B" stroke-width="2" fill="#171D29"/>
+  
+  <!-- Center Emblem: Engineering Gear & Torch -->
+  <g transform="translate(120, 120)">
+    <!-- 8-tooth technical gear -->
+    <circle cx="0" cy="0" r="28" stroke="#C6A45B" stroke-width="2" fill="none"/>
+    <path d="M-4,-34 h8 v8 h-8 z M-4,26 h8 v8 h-8 z M-34,-4 h8 v8 h-8 z M26,-4 h8 v8 h-8 z" fill="#C6A45B"/>
+    <path d="M-24,-24 l6,6 -6,6 -6,-6 z M18,-24 l6,6 -6,6 -6,-6 z M-24,18 l6,6 -6,6 -6,-6 z M18,18 l6,6 -6,6 -6,-6 z" fill="#C6A45B"/>
+    
+    <!-- Torch Flame (Knowledge) -->
+    <path d="M0,-16 C5,-10 9,-4 6,4 C4,9 -4,9 -6,4 C-9,-4 -5,-10 0,-16 Z" fill="#C6A45B"/>
+    <circle cx="0" cy="0" r="7" fill="#08090C" stroke="#B7BEC8" stroke-width="1.5"/>
+  </g>
+</svg>

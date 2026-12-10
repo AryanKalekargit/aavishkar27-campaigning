@@ -1,0 +1,10 @@
+# Aavishkar'27 Universal Apache URL Rewrite
+RewriteEngine On
+
+# Stop if actual file or directory exists
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Route all other traffic to front controller
+RewriteRule ^ index.php [QSA,L]
