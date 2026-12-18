@@ -1,9 +1,45 @@
+<?php
+$pageTitle = $title ?? "Aavishkar'27 Campaigning Portal — GCE Karad";
+$metaDesc = $metaDescription ?? "Official Aavishkar'27 Campaigning & Institutional Registration Portal for Government College of Engineering, Karad. Register across 15 technical & non-technical challenges or verify official receipts.";
+$ogImage = full_url('assets/images/og-preview.jpg');
+$ogUrl = full_url(ltrim(parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH) ?: '/', '/'));
+?>
 <!DOCTYPE html>
 <html class="dark" lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title><?= e($title ?? "Aavishkar'27 — GCE Karad") ?></title>
+  <title><?= e($pageTitle) ?></title>
+  <meta name="description" content="<?= e($metaDesc) ?>">
+  <meta name="theme-color" content="#08090C">
+
+  <!-- Favicons & App Icons -->
+  <link rel="icon" type="image/x-icon" href="<?= url('favicon.ico') ?>">
+  <link rel="icon" type="image/png" sizes="32x32" href="<?= asset('images/favicon-32x32.png') ?>">
+  <link rel="icon" type="image/png" sizes="16x16" href="<?= asset('images/favicon-16x16.png') ?>">
+  <link rel="icon" type="image/png" sizes="512x512" href="<?= asset('images/favicon-512x512.png') ?>">
+  <link rel="apple-touch-icon" sizes="180x180" href="<?= asset('images/apple-touch-icon.png') ?>">
+  <link rel="manifest" href="<?= asset('site.webmanifest') ?>">
+
+  <!-- Open Graph / WhatsApp / LinkedIn / Social Share Preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Aavishkar'27 — GCE Karad">
+  <meta property="og:title" content="<?= e($pageTitle) ?>">
+  <meta property="og:description" content="<?= e($metaDesc) ?>">
+  <meta property="og:url" content="<?= e($ogUrl) ?>">
+  <meta property="og:image" content="<?= e($ogImage) ?>">
+  <meta property="og:image:secure_url" content="<?= e($ogImage) ?>">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Aavishkar'27 — Official Campaigning & Registration Portal, Government College of Engineering, Karad">
+
+  <!-- Twitter / X Preview Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="<?= e($pageTitle) ?>">
+  <meta name="twitter:description" content="<?= e($metaDesc) ?>">
+  <meta name="twitter:image" content="<?= e($ogImage) ?>">
+  <meta name="twitter:image:alt" content="Aavishkar'27 — Official Campaigning & Registration Portal, GCE Karad">
   
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -41,7 +77,6 @@
   </script>
 
   <link rel="stylesheet" href="<?= asset('css/main.css') ?>">
-  <link rel="icon" type="image/png" href="<?= asset('images/aavishkar_logo.png') ?>">
 
   <style>
     /* Invisible Scrollbars across all browsers */

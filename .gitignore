@@ -11,6 +11,7 @@ database/*.sqlite-wal
 # User uploads and temporary artifacts
 uploads/payment_proofs/*
 !uploads/payment_proofs/.gitkeep
+use this/
 tmp_chrome/
 *.log
 

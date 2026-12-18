@@ -32,6 +32,26 @@ function asset(string $path): string {
 }
 
 /**
+ * Generate absolute HTTPS/HTTP URL (required by Open Graph / WhatsApp link crawlers)
+ */
+function full_url(string $path = ''): string {
+    $relative = url($path);
+    $proto = $_SERVER['HTTP_X_FORWARDED_PROTO']
+        ?? ((!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off') ? 'https' : 'http');
+    if (getenv('VERCEL') || !empty($_ENV['VERCEL']) || !empty($_SERVER['VERCEL'])) {
+        $proto = 'https';
+    }
+    $host = $_SERVER['HTTP_X_FORWARDED_HOST']
+        ?? $_SERVER['HTTP_HOST']
+        ?? getenv('VERCEL_URL')
+        ?? '';
+    if ($host === '') {
+        return $relative;
+    }
+    return $proto . '://' . $host . $relative;
+}
+
+/**
  * Format currency in Indian Rupees format (₹)
  */
 function formatCurrency(float $amount): string {

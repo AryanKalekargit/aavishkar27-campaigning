@@ -10,6 +10,27 @@ $currentUri = $_SERVER['REQUEST_URI'] ?? '';
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title><?= e($title ?? "Aavishkar'27 Portal") ?> — GCE Karad</title>
+  <meta name="description" content="Official Aavishkar'27 Campaigning & Institutional Registration Portal — Government College of Engineering, Karad.">
+  <meta name="theme-color" content="#08090C">
+
+  <!-- Favicons & App Icons -->
+  <link rel="icon" type="image/x-icon" href="<?= url('favicon.ico') ?>">
+  <link rel="icon" type="image/png" sizes="32x32" href="<?= asset('images/favicon-32x32.png') ?>">
+  <link rel="icon" type="image/png" sizes="16x16" href="<?= asset('images/favicon-16x16.png') ?>">
+  <link rel="icon" type="image/png" sizes="512x512" href="<?= asset('images/favicon-512x512.png') ?>">
+  <link rel="apple-touch-icon" sizes="180x180" href="<?= asset('images/apple-touch-icon.png') ?>">
+  <link rel="manifest" href="<?= asset('site.webmanifest') ?>">
+
+  <!-- Open Graph / Social Share Preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Aavishkar'27 — GCE Karad">
+  <meta property="og:title" content="<?= e(($title ?? "Aavishkar'27 Portal") . " — GCE Karad") ?>">
+  <meta property="og:description" content="Official Aavishkar'27 Campaigning & Institutional Registration Portal — Government College of Engineering, Karad.">
+  <meta property="og:image" content="<?= e(full_url('assets/images/og-preview.jpg')) ?>">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="<?= e(full_url('assets/images/og-preview.jpg')) ?>">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -47,7 +68,6 @@ $currentUri = $_SERVER['REQUEST_URI'] ?? '';
   </script>
 
   <link rel="stylesheet" href="<?= asset('css/main.css') ?>">
-  <link rel="icon" type="image/png" href="<?= asset('images/aavishkar_logo.png') ?>">
 
   <style>
     /* Invisible Scrollbars across all browsers */
